@@ -14,11 +14,11 @@ x install eightctl
 
 ## Code insight
 
-Total: **9,104** lines of code across **99** files in the top 5 languages.
+Total: **9,157** lines of code across **100** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 8,595 | 172 | 851 | 92 |
+| Go | 8,648 | 172 | 853 | 93 |
 | Bash | 214 | 4 | 17 | 2 |
 | Yaml | 129 | 0 | 38 | 1 |
 | Python | 55 | 2 | 17 | 2 |
@@ -33,27 +33,27 @@ Total: **9,104** lines of code across **99** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.12` (2026-11-16)
-- **Last commit**: 2026-11-21
+- **Last commit**: 2026-12-12
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 108 · **Forks**: 32 · **Open issues**: 15 · **Contributors**: 7
+- **Stars**: 108 · **Forks**: 32 · **Open issues**: 15 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 93 · **Open PRs**: 2 · **Closed issues**: 15 · **Open issues**: 0 · **Commits**: 132
+- **Releases**: 13 · **Merged PRs**: 94 · **Open PRs**: 1 · **Closed issues**: 15 · **Open issues**: 0 · **Commits**: 133
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 3 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-12 | 2 | 5 | 1 | 0 | 0 | 5 |
-| 90d | 2026-09-12 | 7 | 34 | 2 | 1 | 0 | 18 |
-| last180d | 2026-06-14 | 13 | 82 | 2 | 2 | 0 | 86 |
-| 360d | 2025-12-16 | 13 | 91 | 2 | 15 | 0 | 108 |
-| last720d | 2024-12-21 | 13 | 93 | 2 | 15 | 0 | 132 |
+| 30d | 2026-11-12 | 1 | 4 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-13 | 2 | 6 | 0 | 0 | 0 | 6 |
+| 90d | 2026-09-13 | 6 | 21 | 1 | 1 | 0 | 19 |
+| last180d | 2026-06-15 | 13 | 83 | 1 | 2 | 0 | 87 |
+| 360d | 2025-12-17 | 13 | 92 | 1 | 15 | 0 | 109 |
+| last720d | 2024-12-22 | 13 | 94 | 1 | 15 | 0 | 133 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for eightctl lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:50:54Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:18:25Z._
