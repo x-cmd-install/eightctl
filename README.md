@@ -38,7 +38,7 @@ Total: **9,157** lines of code across **100** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 108 · **Forks**: 32 · **Open issues**: 15 · **Contributors**: 8
+- **Stars**: 109 · **Forks**: 32 · **Open issues**: 15 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **9,157** lines of code across **100** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 4 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-14 | 2 | 6 | 0 | 0 | 0 | 4 |
-| 90d | 2026-09-14 | 6 | 19 | 1 | 1 | 0 | 17 |
-| last180d | 2026-06-16 | 13 | 83 | 1 | 2 | 0 | 87 |
-| 360d | 2025-12-18 | 13 | 92 | 1 | 15 | 0 | 106 |
-| last720d | 2024-12-23 | 13 | 94 | 1 | 15 | 0 | 133 |
+| 30d | 2026-11-14 | 1 | 3 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-15 | 2 | 5 | 0 | 0 | 0 | 4 |
+| 90d | 2026-09-15 | 5 | 17 | 1 | 1 | 0 | 17 |
+| last180d | 2026-06-17 | 13 | 83 | 1 | 2 | 0 | 87 |
+| 360d | 2025-12-19 | 13 | 92 | 1 | 15 | 0 | 106 |
+| last720d | 2024-12-24 | 13 | 94 | 1 | 15 | 0 | 133 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for eightctl lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:53:08Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:57:59Z._
