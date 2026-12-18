@@ -48,12 +48,12 @@ Total: **9,157** lines of code across **100** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 2 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-18 | 2 | 5 | 0 | 0 | 0 | 4 |
-| 90d | 2026-09-18 | 5 | 17 | 1 | 0 | 0 | 17 |
-| last180d | 2026-06-20 | 13 | 83 | 1 | 2 | 0 | 87 |
-| 360d | 2025-12-22 | 13 | 92 | 1 | 15 | 0 | 106 |
-| last720d | 2024-12-27 | 13 | 94 | 1 | 15 | 0 | 133 |
+| 30d | 2026-11-18 | 0 | 2 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-19 | 2 | 5 | 0 | 0 | 0 | 4 |
+| 90d | 2026-09-19 | 5 | 17 | 1 | 0 | 0 | 17 |
+| last180d | 2026-06-21 | 13 | 83 | 1 | 2 | 0 | 87 |
+| 360d | 2025-12-23 | 13 | 92 | 1 | 15 | 0 | 106 |
+| last720d | 2024-12-28 | 13 | 94 | 1 | 15 | 0 | 133 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for eightctl lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:51:50Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:52:42Z._
