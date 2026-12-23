@@ -14,11 +14,11 @@ x install eightctl
 
 ## Code insight
 
-Total: **8,771** lines of code across **100** files in the top 5 languages.
+Total: **8,933** lines of code across **102** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 8,247 | 151 | 818 | 93 |
+| Go | 8,409 | 153 | 827 | 95 |
 | Bash | 214 | 4 | 17 | 2 |
 | Yaml | 144 | 0 | 42 | 1 |
 | Python | 55 | 2 | 17 | 2 |
@@ -32,8 +32,8 @@ Total: **8,771** lines of code across **100** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.3.0` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Latest**: `v0.3.1` (2026-12-22)
+- **Last commit**: 2026-12-22
 - **Assets in release**: 11
 
 ## Popularity
@@ -42,34 +42,34 @@ Total: **8,771** lines of code across **100** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 97 · **Open PRs**: 1 · **Closed issues**: 15 · **Open issues**: 0 · **Commits**: 136
+- **Releases**: 15 · **Merged PRs**: 99 · **Open PRs**: 1 · **Closed issues**: 15 · **Open issues**: 0 · **Commits**: 138
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 4 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-23 | 2 | 7 | 0 | 0 | 0 | 7 |
-| 90d | 2026-09-23 | 5 | 15 | 1 | 0 | 0 | 15 |
-| last180d | 2026-06-25 | 14 | 86 | 1 | 2 | 0 | 89 |
-| 360d | 2025-12-27 | 14 | 95 | 1 | 15 | 0 | 109 |
-| last720d | 2025-01-01 | 14 | 97 | 1 | 15 | 0 | 136 |
+| 30d | 2026-11-23 | 2 | 6 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-24 | 3 | 9 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-24 | 6 | 17 | 1 | 0 | 0 | 17 |
+| last180d | 2026-06-26 | 15 | 88 | 1 | 2 | 0 | 91 |
+| 360d | 2025-12-28 | 15 | 97 | 1 | 15 | 0 | 111 |
+| last720d | 2025-01-02 | 15 | 99 | 1 | 15 | 0 | 138 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [ASSET-INVENTORY.json](https://github.com/steipete/eightctl/releases/download/v0.3.0/ASSET-INVENTORY.json) | 1.8 KiB | `other` |
-| [eightctl_0.3.0_darwin_amd64.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.0/eightctl_0.3.0_darwin_amd64.tar.gz) | 4.9 MiB | `native/darwin/x64` |
-| [eightctl_0.3.0_darwin_arm64.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.0/eightctl_0.3.0_darwin_arm64.tar.gz) | 4.4 MiB | `native/darwin/arm64` |
-| [eightctl_0.3.0_linux_amd64.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.0/eightctl_0.3.0_linux_amd64.tar.gz) | 4.9 MiB | `native/linux/x64` |
-| [eightctl_0.3.0_linux_arm64.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.0/eightctl_0.3.0_linux_arm64.tar.gz) | 4.4 MiB | `native/linux/arm64` |
-| [eightctl_0.3.0_universal_darwin_all.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.0/eightctl_0.3.0_universal_darwin_all.tar.gz) | 9.3 MiB | `native/darwin/x64` |
-| [eightctl_0.3.0_windows_amd64.zip](https://github.com/steipete/eightctl/releases/download/v0.3.0/eightctl_0.3.0_windows_amd64.zip) | 4.9 MiB | `native/win/x64` |
-| [eightctl_0.3.0_windows_arm64.zip](https://github.com/steipete/eightctl/releases/download/v0.3.0/eightctl_0.3.0_windows_arm64.zip) | 4.4 MiB | `native/win/arm64` |
-| [RELEASE-NOTES.md](https://github.com/steipete/eightctl/releases/download/v0.3.0/RELEASE-NOTES.md) | 787 B | `other` |
-| [SHA256SUMS](https://github.com/steipete/eightctl/releases/download/v0.3.0/SHA256SUMS) | 967 B | `other` |
-| [SIGNING-MANIFEST.json](https://github.com/steipete/eightctl/releases/download/v0.3.0/SIGNING-MANIFEST.json) | 1.8 KiB | `other` |
+| [ASSET-INVENTORY.json](https://github.com/steipete/eightctl/releases/download/v0.3.1/ASSET-INVENTORY.json) | 1.8 KiB | `other` |
+| [eightctl_0.3.1_darwin_amd64.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_darwin_amd64.tar.gz) | 4.9 MiB | `native/darwin/x64` |
+| [eightctl_0.3.1_darwin_arm64.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_darwin_arm64.tar.gz) | 4.4 MiB | `native/darwin/arm64` |
+| [eightctl_0.3.1_linux_amd64.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_linux_amd64.tar.gz) | 4.9 MiB | `native/linux/x64` |
+| [eightctl_0.3.1_linux_arm64.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_linux_arm64.tar.gz) | 4.4 MiB | `native/linux/arm64` |
+| [eightctl_0.3.1_universal_darwin_all.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_universal_darwin_all.tar.gz) | 9.3 MiB | `native/darwin/x64` |
+| [eightctl_0.3.1_windows_amd64.zip](https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_windows_amd64.zip) | 4.9 MiB | `native/win/x64` |
+| [eightctl_0.3.1_windows_arm64.zip](https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_windows_arm64.zip) | 4.4 MiB | `native/win/arm64` |
+| [RELEASE-NOTES.md](https://github.com/steipete/eightctl/releases/download/v0.3.1/RELEASE-NOTES.md) | 462 B | `other` |
+| [SHA256SUMS](https://github.com/steipete/eightctl/releases/download/v0.3.1/SHA256SUMS) | 967 B | `other` |
+| [SIGNING-MANIFEST.json](https://github.com/steipete/eightctl/releases/download/v0.3.1/SIGNING-MANIFEST.json) | 1.8 KiB | `other` |
 
 ## Improve this data
 
@@ -80,4 +80,4 @@ Install metadata for eightctl lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:23:46Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:31:45Z._

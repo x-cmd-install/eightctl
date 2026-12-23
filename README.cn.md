@@ -14,11 +14,11 @@ x install eightctl
 
 ## 代码洞察
 
-合计: **8,771** 行代码（覆盖前 5 种语言、共 **100** 个文件）。
+合计: **8,933** 行代码（覆盖前 5 种语言、共 **102** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 8,247 | 151 | 818 | 93 |
+| Go | 8,409 | 153 | 827 | 95 |
 | Bash | 214 | 4 | 17 | 2 |
 | Yaml | 144 | 0 | 42 | 1 |
 | Python | 55 | 2 | 17 | 2 |
@@ -32,8 +32,8 @@ x install eightctl
 
 ## 发布
 
-- **最新版本**: `v0.3.0` (2026-12-21)
-- **最近提交**: 2026-12-21
+- **最新版本**: `v0.3.1` (2026-12-22)
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 11 个
 
 ## 流行度
@@ -42,34 +42,34 @@ x install eightctl
 
 ## 累计统计
 
-- **发布数**: 14 · **已合并 PR**: 97 · **开放 PR**: 1 · **已关闭 issue**: 15 · **开放 issue**: 0 · **提交数**: 136
+- **发布数**: 15 · **已合并 PR**: 99 · **开放 PR**: 1 · **已关闭 issue**: 15 · **开放 issue**: 0 · **提交数**: 138
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 4 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-23 | 2 | 7 | 0 | 0 | 0 | 7 |
-| 90d | 2026-09-23 | 5 | 15 | 1 | 0 | 0 | 15 |
-| last180d | 2026-06-25 | 14 | 86 | 1 | 2 | 0 | 89 |
-| 360d | 2025-12-27 | 14 | 95 | 1 | 15 | 0 | 109 |
-| last720d | 2025-01-01 | 14 | 97 | 1 | 15 | 0 | 136 |
+| 30d | 2026-11-23 | 2 | 6 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-24 | 3 | 9 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-24 | 6 | 17 | 1 | 0 | 0 | 17 |
+| last180d | 2026-06-26 | 15 | 88 | 1 | 2 | 0 | 91 |
+| 360d | 2025-12-28 | 15 | 97 | 1 | 15 | 0 | 111 |
+| last720d | 2025-01-02 | 15 | 99 | 1 | 15 | 0 | 138 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [ASSET-INVENTORY.json](https://github.com/steipete/eightctl/releases/download/v0.3.0/ASSET-INVENTORY.json) | 1.8 KiB | `other` |
-| [eightctl_0.3.0_darwin_amd64.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.0/eightctl_0.3.0_darwin_amd64.tar.gz) | 4.9 MiB | `native/darwin/x64` |
-| [eightctl_0.3.0_darwin_arm64.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.0/eightctl_0.3.0_darwin_arm64.tar.gz) | 4.4 MiB | `native/darwin/arm64` |
-| [eightctl_0.3.0_linux_amd64.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.0/eightctl_0.3.0_linux_amd64.tar.gz) | 4.9 MiB | `native/linux/x64` |
-| [eightctl_0.3.0_linux_arm64.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.0/eightctl_0.3.0_linux_arm64.tar.gz) | 4.4 MiB | `native/linux/arm64` |
-| [eightctl_0.3.0_universal_darwin_all.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.0/eightctl_0.3.0_universal_darwin_all.tar.gz) | 9.3 MiB | `native/darwin/x64` |
-| [eightctl_0.3.0_windows_amd64.zip](https://github.com/steipete/eightctl/releases/download/v0.3.0/eightctl_0.3.0_windows_amd64.zip) | 4.9 MiB | `native/win/x64` |
-| [eightctl_0.3.0_windows_arm64.zip](https://github.com/steipete/eightctl/releases/download/v0.3.0/eightctl_0.3.0_windows_arm64.zip) | 4.4 MiB | `native/win/arm64` |
-| [RELEASE-NOTES.md](https://github.com/steipete/eightctl/releases/download/v0.3.0/RELEASE-NOTES.md) | 787 B | `other` |
-| [SHA256SUMS](https://github.com/steipete/eightctl/releases/download/v0.3.0/SHA256SUMS) | 967 B | `other` |
-| [SIGNING-MANIFEST.json](https://github.com/steipete/eightctl/releases/download/v0.3.0/SIGNING-MANIFEST.json) | 1.8 KiB | `other` |
+| [ASSET-INVENTORY.json](https://github.com/steipete/eightctl/releases/download/v0.3.1/ASSET-INVENTORY.json) | 1.8 KiB | `other` |
+| [eightctl_0.3.1_darwin_amd64.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_darwin_amd64.tar.gz) | 4.9 MiB | `native/darwin/x64` |
+| [eightctl_0.3.1_darwin_arm64.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_darwin_arm64.tar.gz) | 4.4 MiB | `native/darwin/arm64` |
+| [eightctl_0.3.1_linux_amd64.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_linux_amd64.tar.gz) | 4.9 MiB | `native/linux/x64` |
+| [eightctl_0.3.1_linux_arm64.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_linux_arm64.tar.gz) | 4.4 MiB | `native/linux/arm64` |
+| [eightctl_0.3.1_universal_darwin_all.tar.gz](https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_universal_darwin_all.tar.gz) | 9.3 MiB | `native/darwin/x64` |
+| [eightctl_0.3.1_windows_amd64.zip](https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_windows_amd64.zip) | 4.9 MiB | `native/win/x64` |
+| [eightctl_0.3.1_windows_arm64.zip](https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_windows_arm64.zip) | 4.4 MiB | `native/win/arm64` |
+| [RELEASE-NOTES.md](https://github.com/steipete/eightctl/releases/download/v0.3.1/RELEASE-NOTES.md) | 462 B | `other` |
+| [SHA256SUMS](https://github.com/steipete/eightctl/releases/download/v0.3.1/SHA256SUMS) | 967 B | `other` |
+| [SIGNING-MANIFEST.json](https://github.com/steipete/eightctl/releases/download/v0.3.1/SIGNING-MANIFEST.json) | 1.8 KiB | `other` |
 
 ## 改进这些数据
 
@@ -80,4 +80,4 @@ eightctl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:23:46Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:31:46Z._
