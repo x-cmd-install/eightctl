@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4603558,
       "digest": "sha256:243105d4477ef9734dfd6154c2a888995416020ff152e06c3030902a6cf1a0b7",
-      "download_count": 5,
+      "download_count": 14,
       "created_at": "2026-12-22T22:35:55Z",
       "updated_at": "2026-12-22T22:35:56Z",
       "browser_download_url": "https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 5173951,
       "digest": "sha256:f2a58367b8b3e7a9555fa0456d2edac05f756c8cfbcf68bd3f82a885419207ae",
-      "download_count": 7,
+      "download_count": 12,
       "created_at": "2026-12-22T22:35:56Z",
       "updated_at": "2026-12-22T22:35:57Z",
       "browser_download_url": "https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_linux_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4640609,
       "digest": "sha256:f5e8782f6177b1f610469b649a355ecdb2af712b3951c66c22c587419100fae3",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-22T22:35:58Z",
       "updated_at": "2026-12-22T22:35:59Z",
       "browser_download_url": "https://github.com/steipete/eightctl/releases/download/v0.3.1/eightctl_0.3.1_linux_arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 967,
       "digest": "sha256:00fc0c19da61be62d966e75664e55d7f37bfd516e1a3760780cea3220e548093",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-22T22:35:51Z",
       "updated_at": "2026-12-22T22:35:52Z",
       "browser_download_url": "https://github.com/steipete/eightctl/releases/download/v0.3.1/SHA256SUMS"

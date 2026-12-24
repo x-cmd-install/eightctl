@@ -2,8 +2,8 @@
   srcname: eightctl-bin
   binname: eightctl-bin
   visiblename: eightctl-bin
-  version: 0.2.12
-  origversion: 0.2.12-1
+  version: 0.3.1
+  origversion: 0.3.1-1
   status: newest
   summary: Fetch data from and control Eight Sleep pods
   maintainers:
@@ -14,7 +14,7 @@
   srcname: misc/eightctl
   binname: eightctl
   visiblename: misc/eightctl
-  version: 0.2.12
+  version: 0.3.1
   origversion: null
   status: newest
   summary: Control your sleep from the terminal
@@ -22,3 +22,15 @@
     - yuri@freebsd.org
   categories:
     - misc
+- repo: vaur
+  srcname: eightctl-bin
+  binname: eightctl-bin
+  visiblename: eightctl-bin
+  version: 0.3.0
+  origversion: 0.3.0-1
+  status: outdated
+  summary: Fetch data from and control Eight Sleep pods
+  maintainers:
+    - ahp@aur
+  licenses:
+    - MIT
