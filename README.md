@@ -48,12 +48,12 @@ Total: **8,933** lines of code across **102** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 6 | 0 | 0 | 0 | 6 |
-| last60d | 2026-10-30 | 3 | 9 | 0 | 0 | 0 | 9 |
-| 90d | 2026-09-30 | 6 | 16 | 1 | 0 | 0 | 14 |
-| last180d | 2026-07-02 | 15 | 85 | 1 | 2 | 0 | 88 |
-| 360d | 2026-01-03 | 15 | 97 | 1 | 15 | 0 | 110 |
-| last720d | 2025-01-08 | 15 | 99 | 1 | 15 | 0 | 138 |
+| 30d | 2026-11-30 | 2 | 6 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-31 | 3 | 9 | 0 | 0 | 0 | 9 |
+| 90d | 2026-10-01 | 6 | 14 | 1 | 0 | 0 | 14 |
+| last180d | 2026-07-03 | 15 | 85 | 1 | 2 | 0 | 88 |
+| 360d | 2026-01-04 | 15 | 97 | 1 | 15 | 0 | 110 |
+| last720d | 2025-01-09 | 15 | 99 | 1 | 15 | 0 | 138 |
 
 ## Release assets
 
@@ -71,6 +71,10 @@ Total: **8,933** lines of code across **102** files in the top 5 languages.
 | [SHA256SUMS](https://github.com/steipete/eightctl/releases/download/v0.3.1/SHA256SUMS) | 967 B | `other` |
 | [SIGNING-MANIFEST.json](https://github.com/steipete/eightctl/releases/download/v0.3.1/SIGNING-MANIFEST.json) | 1.8 KiB | `other` |
 
+## Distribution status
+
+Reported by **3** distros on [repology.org](https://repology.org/project/eightctl). **3** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for eightctl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `eightctl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -80,4 +84,4 @@ Install metadata for eightctl lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:36:56Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:04:47Z._
